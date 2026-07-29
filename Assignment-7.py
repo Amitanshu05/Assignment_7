@@ -1,9 +1,9 @@
 # # Assignment 7: Customer Segmentation using K-Means Clustering and PCA
 #
-# **Name:** AADISH ADLAK
-# **Registration Number:** 23BCE10681
-# **Application Number:** IN26010985
-# **Batch Number:** 9A
+# **Name:** AMITANSHU VARSHNEY
+# **Registration Number:** 23BCE10444
+# **Application Number:** IN26010689
+# **Batch Number:** 2B
 #
 # **Problem Statement:** A shopping mall wants to divide its customers into
 # different groups based on their annual income and spending behavior, to

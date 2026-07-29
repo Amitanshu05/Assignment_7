@@ -4,13 +4,13 @@
 
 | Field | Value |
 |---|---|
-| **Name** | AADISH ADLAK |
-| **Registration Number** | 23BCE10681 |
-| **Application Number** | IN26010985 |
-| **Batch Number** | 9A |
+| **Name** | AMITANSHU VARSHNEY |
+| **Registration Number** | 23BCE10444 |
+| **Application Number** | IN26010689 |
+| **Batch Number** | 2B |
 | **Assignment Number** | Assignment - 7 |
-| **Email Address** | adlakaadish@gmail.com |
-| **Public GitHub Repository Link** | https://github.com/AADISHADLAK/MPONLINE-Assignment-7 |
+| **Email Address** | amitanshu.23bce10444@vitbhopal.ac.in |
+| **Public GitHub Repository Link** | https://github.com/Amitanshu05/Assignment_7 |
 
 ---
 
@@ -197,7 +197,7 @@ easier to interpret and present to stakeholders.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/AADISHADLAK/MPONLINE-Assignment-7.git
+git clone https://github.com/Amitanshu05/Assignment_7.git
 cd MPONLINE-Assignment-7
 
 # 2. Install dependencies
